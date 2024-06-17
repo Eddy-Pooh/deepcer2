@@ -51,7 +51,7 @@ license_link: LICENSE
 
 
 <p align="center">
-  <a href="https://github.com/deepseek-ai/DeepSeek-Coder-V2/paper.pdf"><b>Paper Link</b>👁️</a>
+  <a href="https://github.com/deepseek-ai/DeepSeek-Coder-V2/blob/main/paper.pdf"><b>Paper Link</b>👁️</a>
 </p>
 
 # DeepSeek-Coder-V2: Breaking the Barrier of Closed-Source Models in Code Intelligence
@@ -83,7 +83,7 @@ We release the DeepSeek-Coder-V2 with 16B and 236B parameters based on the [Deep
 
 ## 3. Chat Website
 
-You can chat with the DeepSeek-Coder-V2 on DeepSeek's official website: [chat.deepseek.com](https://chat.deepseek.com/sign_in)
+You can chat with the DeepSeek-Coder-V2 on DeepSeek's official website: [coder.deepseek.com](https://coder.deepseek.com/sign_in)
 
 ## 4. API Platform
 We also provide OpenAI-Compatible API at DeepSeek Platform: [platform.deepseek.com](https://platform.deepseek.com/). Sign up for over millions of free tokens. And you can also pay-as-you-go at an unbeatable price.
