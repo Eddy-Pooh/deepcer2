@@ -2,6 +2,7 @@
 license: other
 license_name: deepseek-license
 license_link: LICENSE
+base_model: deepseek-ai/DeepSeek-Coder-V2-Base
 ---
 <!-- markdownlint-disable first-line-h1 -->
 <!-- markdownlint-disable html -->
