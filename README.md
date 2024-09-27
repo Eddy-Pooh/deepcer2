@@ -3,6 +3,8 @@ license: other
 license_name: deepseek-license
 license_link: LICENSE
 base_model: deepseek-ai/DeepSeek-Coder-V2-Base
+new_version: deepseek-ai/DeepSeek-Coder-V2-Instruct-0724
+library_name: transformers
 ---
 <!-- markdownlint-disable first-line-h1 -->
 <!-- markdownlint-disable html -->
